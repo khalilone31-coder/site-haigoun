@@ -623,3 +623,14 @@ table.model-table tr:hover td{ background: rgba(124,179,66,0.07); }
   direction: rtl;
   text-align: right;
 }
+/* Fond bandeau : image énergie verte */
+.hero{
+  background:
+    linear-gradient(90deg, rgba(8,30,25,.78) 0%, rgba(8,30,25,.40) 55%, rgba(8,30,25,.12) 100%),
+    url('fond-energie.jpg') center / cover no-repeat;
+}
+.page-hero{
+  background:
+    linear-gradient(90deg, rgba(8,30,25,.75) 0%, rgba(8,30,25,.35) 100%),
+    url('fond-energie.jpg') center / cover no-repeat;
+}
